@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookCafe | Coffee & Books</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #F5EFE6; scroll-behavior: smooth; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-bg { 
+            background: linear-gradient(rgba(26, 16, 10, 0.7), rgba(26, 16, 10, 0.7)), 
+            url('https://images.unsplash.com/photo-1521017432531-fbd92d744264?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .menu-card { transition: all 0.4s ease; border-bottom: 1px solid rgba(44, 27, 18, 0.1); }
+        .menu-card:hover { border-bottom-color: #D4AF37; padding-left: 10px; }
+        .stamp-slot { border: 2px dashed #D4AF37; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+        .stamp-active { background-color: #D4AF37; color: #1a100a; border-style: solid; box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); }
+    </style>
+</head>
+<body class="text-[#2C1B12]">
+
+    <nav class="fixed w-full z-50 px-8 py-5 flex justify-between items-center bg-[#1a100a]/90 backdrop-blur-md text-[#F5EFE6] border-b border-[#D4AF37]/20">
+        <div class="text-2xl font-bold tracking-[0.3em] uppercase">Book<span class="text-[#D4AF37]">Cafe</span></div>
+        <div class="hidden md:flex space-x-10 text-sm tracking-widest uppercase">
+            <a href="#menu" class="hover:text-[#D4AF37] transition">Menyu</a>
+            <a href="#campaign" class="hover:text-[#D4AF37] transition">Kampaniya</a>
+            <a href="https://www.instagram.com/kitabevin.bookcafe/" target="_blank" class="hover:text-[#D4AF37] transition">Instagram</a>
+        </div>
+        <a href="https://wa.me/994772740203" class="bg-[#D4AF37] text-[#1a100a] px-6 py-2 rounded-full font-bold text-xs hover:scale-105 transition transform">SİFARİŞ: 077 274 02 03</a>
+    </nav>
+
+    <section class="h-screen hero-bg flex items-center justify-center text-center px-6">
+        <div class="max-w-5xl">
+            <p class="text-[#D4AF37] tracking-[0.5em] uppercase text-xs mb-6 opacity-80 animate-pulse">Xoş Gəlmisiniz</p>
+            <h1 class="text-[#F5EFE6] text-4xl md:text-7xl font-light italic leading-snug mb-10">
+                “Dünyanın harasında olursan ol, olduğun yerdə yox, düşündüyün yerdəsən.”
+            </h1>
+            <div class="w-32 h-[1px] bg-[#D4AF37] mx-auto mb-10"></div>
+            <a href="#menu" class="inline-block border border-[#D4AF37] text-[#D4AF37] px-12 py-4 hover:bg-[#D4AF37] hover:text-[#1a100a] transition duration-500 tracking-widest">MENYUNU KƏŞF ET</a>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+        <div class="relative">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=2000&auto=format&fit=crop" 
+                 class="rounded-lg shadow-2xl z-10 relative w-full h-[500px] object-cover" alt="Kitab rəfi">
+            <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-[#D4AF37] opacity-20 rounded-full blur-3xl"></div>
+        </div>
+        <div>
+            <span class="text-[#D4AF37] font-bold tracking-widest uppercase text-xs">Məkanın Ruhu</span>
+            <h2 class="text-5xl font-serif italic my-6 leading-tight">Səssizliyin ən gözəl musiqisi...</h2>
+            <p class="text-gray-600 leading-relaxed mb-6">
+                BookCafe sadəcə bir qəhvə dükanı deyil. Bura divarlarında klassiklərin pıçıltısı, masalarında isə yeni ideyaların qoxusu olan bir düşüncə limanıdır. 
+                Siz burada dünyanın səs-küyündən qaçıb, bir fincan isti qəhvə ilə uzaq ölkələrə səyahət edə bilərsiniz.
+            </p>
+            <div class="grid grid-cols-2 gap-8 mt-10">
+                <div>
+                    <h4 class="font-bold text-2xl font-serif italic text-[#D4AF37]">3000+</h4>
+                    <p class="text-xs uppercase tracking-widest opacity-60">Seçilmiş Kitab</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-2xl font-serif italic text-[#D4AF37]">50+</h4>
+                    <p class="text-xs uppercase tracking-widest opacity-60">Özəl Qarışıq</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-[#1a100a] text-[#F5EFE6] relative">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+        <i class="fas fa-quote-left text-4xl text-[#D4AF37] mb-8 opacity-50"></i>
+        <h3 class="text-3xl font-serif italic mb-6 leading-relaxed">
+            "Kitab oxumaq, başqasının beyni ilə düşünməkdir."
+        </h3>
+        <p class="text-[#D4AF37] uppercase tracking-[0.3em] text-sm mb-12">— Arthur Schopenhauer</p>
+        
+        <div class="inline-flex items-center space-x-6 bg-white/5 p-6 rounded-2xl backdrop-blur-sm border border-white/10">
+            <img src="img/indir (1).jpeg" 
+                 class="w-16 h-24 object-cover rounded shadow-lg" alt="Kitab">
+            <div class="text-left">
+                <p class="text-[10px] uppercase opacity-50 mb-1">Həftənin Məsləhəti</p>
+                <h4 class="font-bold">Səfillər - Viktor Hüqo</h4>
+                <p class="text-xs italic text-[#D4AF37]">Bu kitabla "Double Espresso" əla gedir.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="campaign" class="py-24 bg-[#EADBC8] px-6">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl font-serif mb-6 italic">Hər qəhvədə bir hekayə...</h2>
+                <p class="mb-6 opacity-80 leading-relaxed">BookCafe-də sadiqlik mükafatlandırılır. Bizdən 10 qəhvə həzzini yaşayın, 10-cu qəhvəniz bizdən sizə hədiyyə olsun. Vizit kartınızı kafemizdən tələb edin!</p>
+                <ul class="space-y-3 font-semibold">
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> 10 Qəhvə al = 1 Hədiyyə</li>
+                    <li><i class="fas fa-check text-[#D4AF37] mr-2"></i> Kitab oxumaq pulsuzdur</li>
+                </ul>
+            </div>
+            <div class="bg-[#1a100a] p-10 rounded-3xl shadow-2xl text-[#F5EFE6]">
+                <div class="flex justify-between items-center mb-8">
+                    <span class="text-xs tracking-widest opacity-50 uppercase">Sadiq Müştəri Kartı</span>
+                    <i class="fas fa-mug-hot text-[#D4AF37] text-2xl"></i>
+                </div>
+                <div class="grid grid-cols-5 gap-4">
+                    <div class="stamp-slot stamp-active"><i class="fas fa-check"></i></div>
+                    <div class="stamp-slot stamp-active"><i class="fas fa-check"></i></div>
+                    <div class="stamp-slot stamp-active"><i class="fas fa-check"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot"><i class="fas fa-coffee opacity-20"></i></div>
+                    <div class="stamp-slot border-solid border-[#D4AF37] bg-[#D4AF37]/20 animate-bounce"><i class="fas fa-gift text-[#D4AF37]"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section id="menu" class="py-24 px-6 max-w-6xl mx-auto">
+    <div class="text-center mb-20">
+        <h2 class="text-5xl font-serif italic mb-4">BookCafe Menyu</h2>
+        <div class="w-20 h-1 bg-[#D4AF37] mx-auto mb-6"></div>
+        <p class="text-gray-500 italic">Ən çox sevilən təamlarımız və özəl seçimlər</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-20 gap-y-12 mb-20">
+        
+        <div>
+            <h3 class="text-[#D4AF37] uppercase tracking-widest text-sm font-bold mb-8 border-l-4 border-[#D4AF37] pl-4">Qəhvə Seçimləri</h3>
+            <div class="space-y-6">
+                <div class="menu-card flex justify-between pb-2"><span>Americano</span> <span>4.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2 font-bold italic"><span>Caramel Latte</span> <span>6.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Cappuccino</span> <span>5.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Flat White</span> <span>6.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Mocha</span> <span>6.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2 text-[#D4AF37] font-semibold"><span>Bumble Coffee (Özəl)</span> <span>8.00 ₼</span></div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[#D4AF37] uppercase tracking-widest text-sm font-bold mb-8 border-l-4 border-[#D4AF37] pl-4">Desertlər</h3>
+            <div class="space-y-6">
+                <div class="menu-card flex justify-between pb-2 font-bold italic"><span>San Sebastian</span> <span>7.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Red Velvet</span> <span>7.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2 border-[#D4AF37]/30"><span>Malaqa</span> <span>8.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Brauni</span> <span>6.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Tiramisu</span> <span>7.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2 text-[#D4AF37] font-semibold"><span>San Sebastian Belçika Şok.</span> <span>9.00 ₼</span></div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[#D4AF37] uppercase tracking-widest text-sm font-bold mb-8 border-l-4 border-[#D4AF37] pl-4">Çay & Soyuqlar</h3>
+            <div class="space-y-6">
+                <div class="menu-card flex justify-between pb-2"><span>Şefin Özəl Çayı</span> <span>9.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Dəmləmə Çay (Böyük)</span> <span>10.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Milkshake Oreo</span> <span>8.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Limonad Klassik</span> <span>6.00 ₼</span></div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[#D4AF37] uppercase tracking-widest text-sm font-bold mb-8 border-l-4 border-[#D4AF37] pl-4">Qəlyanaltılar</h3>
+            <div class="space-y-6">
+                <div class="menu-card flex justify-between pb-2"><span>Kruassan Klassik</span> <span>4.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2 font-bold"><span>Kruassan Şokoladlı</span> <span>6.00 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Sendviç Toyuqlu</span> <span>7.50 ₼</span></div>
+                <div class="menu-card flex justify-between pb-2"><span>Klub Sendviç</span> <span>9.00 ₼</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center">
+        <a href="https://www.menyumuz.online/menu/kitabevin" target="_blank" 
+           class="inline-block border-2 border-[#D4AF37] text-[#1a100a] px-12 py-4 font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition-all duration-500 rounded-sm">
+            BÜTÜN MENYUNU GÖRÜNTÜLƏ <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+        </a>
+        <p class="mt-4 text-[10px] text-gray-400 uppercase tracking-widest">Daha çox seçim üçün rəqəmsal menyumuza keçid edin</p>
+    </div>
+</section>
+
+    <section id="book-shelf" class="py-24 bg-white px-6">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-serif italic mb-2">Seçilmiş Hekayələr</h2>
+            <p class="text-[#D4AF37] tracking-[0.3em] uppercase text-[10px]">Həm Oxu, Həm Sahib Ol</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16">
+            
+            <div class="flex flex-col items-center text-center group">
+                <div class="relative mb-6">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400" 
+                         class="w-48 h-72 object-cover shadow-2xl rounded-sm transition-transform duration-500 group-hover:scale-105" alt="Kiçik Prins">
+                    <div class="absolute -bottom-4 -right-4 bg-[#1a100a] text-[#D4AF37] px-4 py-2 font-bold text-sm shadow-xl border border-[#D4AF37]">12.00 ₼</div>
+                </div>
+                <h4 class="text-xl font-bold mb-2 uppercase tracking-wider">Kiçik Prins</h4>
+                <p class="text-sm italic text-gray-500 mb-6 leading-relaxed px-4">
+                    "Əsl gözəllik gözlə görülməz, onu ürəklə hiss etmək lazımdır."
+                </p>
+                <a href="https://wa.me/994772740203?text=Kiçik%20Prins%20kitabını%20sifariş%20etmək%20istəyirəm" 
+                   class="text-[10px] font-bold tracking-[0.2em] border-b-2 border-[#D4AF37] pb-1 hover:text-[#D4AF37] transition">SİFARİŞ ET</a>
+            </div>
+
+            <div class="flex flex-col items-center text-center group">
+                <div class="relative mb-6">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=400" 
+                         class="w-48 h-72 object-cover shadow-2xl rounded-sm transition-transform duration-500 group-hover:scale-105" alt="1984">
+                    <div class="absolute -bottom-4 -right-4 bg-[#1a100a] text-[#D4AF37] px-4 py-2 font-bold text-sm shadow-xl border border-[#D4AF37]">15.00 ₼</div>
+                </div>
+                <h4 class="text-xl font-bold mb-2 uppercase tracking-wider">1984 - Orwell</h4>
+                <p class="text-sm italic text-gray-500 mb-6 leading-relaxed px-4">
+                    "Keçmişi idarə edən gələcəyi, gələcəyi idarə edən isə indini idarə edər."
+                </p>
+                <a href="https://wa.me/994772740203" class="text-[10px] font-bold tracking-[0.2em] border-b-2 border-[#D4AF37] pb-1 hover:text-[#D4AF37] transition">SİFARİŞ ET</a>
+            </div>
+
+            <div class="flex flex-col items-center text-center group">
+                <div class="relative mb-6">
+                    <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?q=80&w=400" 
+                         class="w-48 h-72 object-cover shadow-2xl rounded-sm transition-transform duration-500 group-hover:scale-105" alt="Simyagər">
+                    <div class="absolute -bottom-4 -right-4 bg-[#1a100a] text-[#D4AF37] px-4 py-2 font-bold text-sm shadow-xl border border-[#D4AF37]">14.00 ₼</div>
+                </div>
+                <h4 class="text-xl font-bold mb-2 uppercase tracking-wider">Simyagər</h4>
+                <p class="text-sm italic text-gray-500 mb-6 leading-relaxed px-4">
+                    "Bir şeyi ürəkdən istəsən, bütün kainat sənə kömək edər."
+                </p>
+                <a href="https://wa.me/994772740203" class="text-[10px] font-bold tracking-[0.2em] border-b-2 border-[#D4AF37] pb-1 hover:text-[#D4AF37] transition">SİFARİŞ ET</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-[#1a100a] text-[#F5EFE6] py-20 px-6 border-t border-[#D4AF37]/30">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 text-center md:text-left">
+            <div>
+                <div class="text-2xl font-bold tracking-widest mb-6">BOOK<span class="text-[#D4AF37]">CAFE</span></div>
+                <p class="text-sm opacity-60 leading-relaxed italic">“Kitabxana insan ruhunun bütün zənginliklərinin xəzinəsidir.”</p>
+            </div>
+            <div>
+                <h4 class="text-[#D4AF37] uppercase tracking-[0.2em] text-xs font-bold mb-6">Əlaqə & Ünvan</h4>
+                <p class="text-sm mb-4">📍 Xırdalan – Heydər Əliyev pr. 1</p>
+                <p class="text-sm mb-4">📍 Nizami m/s. "Grantmart_ın yanı." – Heydər Əliyev pr. 1</p>
+                <a href="https://wa.me/994772740203" class="text-xl font-bold block mb-2">077 274 02 03</a>
+                <p class="text-xs opacity-50">Hər gün: 09:00 - 23:00</p>
+            </div>
+            <div>
+                <h4 class="text-[#D4AF37] uppercase tracking-[0.2em] text-xs font-bold mb-6">Bizi İzləyin</h4>
+                <a href="https://www.instagram.com/kitabevin.bookcafe/" target="_blank" class="text-3xl hover:text-[#D4AF37] transition"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-20 pt-8 border-t border-white/5 opacity-20 text-[10px] tracking-[0.3em] uppercase">
+            Design & Code by Xetai Azimov
+        </div>
+    </footer>
+
+</body>
+</html>
